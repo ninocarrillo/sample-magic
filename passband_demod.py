@@ -277,8 +277,6 @@ def CalcEqDecodeBPSK(preamble_fft, ref_fft):
 	
 
 
-	#print('BPSK Syncword Demod')
-	#print(BPSK_data_word)
 	sync_field_0 = 0;
 	data_word = 32768
 	for i in range(16):
